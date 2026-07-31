@@ -1,0 +1,17 @@
+from google.colab import drive
+!python /content/run_ranking.py
+
+
+Device: cuda
+GPU: Tesla T4
+Phase 3.1: Gathering baseline predictions...
+Phase 3.2: Calculating Global Ranking scores...
+Ranking Groups: 100% 2400/2400 [03:55<00:00, 10.19it/s]
+
+Ranking complete. Saved to checkpoints/global_ranking.pth
+Top 5 Least Important Groups:
+Rank 1: Layer conv1 | Group 0 | Score: 0.0244
+Rank 2: Layer conv1 | Group 1 | Score: 0.1029
+Rank 3: Layer conv1 | Group 2 | Score: 0.1029
+Rank 4: Layer conv1 | Group 3 | Score: 0.1029
+Rank 5: Layer conv1 | Group 4 | Score: 0.1029
